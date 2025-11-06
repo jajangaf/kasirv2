@@ -1,0 +1,11 @@
+==========================
+Struk Pembelian Mini Kasir
+Tanggal: 06-11-2025 17:20:38
+===========================
+Indomie Goreng  x5	Rp17500
+===========================
+Total: Rp17500
+Diskon: Rp0
+Grand Total: Rp17500
+===========================
+Terima Kasih sudah berbelanja
